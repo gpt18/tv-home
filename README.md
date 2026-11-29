@@ -4,6 +4,10 @@ A small Android TV home screen: a large clock with day and date on a wallpaper b
 
 Built for a 32" Realme Android TV (Android 11, 1 GB RAM), in plain Java with no dependencies.
 
+![Home screen: clock and date over the wallpaper, status icons top right, app row with the selected tile enlarged](docs/home.jpg)
+
+![Hidden apps list, opened by holding OK on the gear](docs/hidden-apps.jpg)
+
 ## Using it
 
 - **Open an app:** OK on its tile. The selected tile is enlarged; the rest are dimmed.
